@@ -1,0 +1,92 @@
+/* ===== Responsive HP ===== */
+@media (max-width: 768px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Header */
+  .header {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .navbar {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  /* Home */
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .home-content h1 {
+    font-size: 22px;
+  }
+
+  .home-content h3 {
+    font-size: 16px;
+  }
+
+  .home-img img {
+    width: 200px;
+    margin-bottom: 20px;
+  }
+
+  .social-icon {
+    justify-content: center;
+  }
+
+  .btn-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* About */
+  .about {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .about-img img {
+    width: 200px;
+    margin-bottom: 20px;
+  }
+
+  /* Work */
+  .work-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .work-item img {
+    width: 100%;
+  }
+
+  /* Contact */
+  .contact form {
+    flex-direction: column;
+  }
+
+  .left-inputs,
+  .right-message {
+    width: 100%;
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    padding: 30px 15px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
